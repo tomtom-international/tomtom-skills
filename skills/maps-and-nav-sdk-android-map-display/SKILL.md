@@ -1,6 +1,9 @@
 ---
 name: maps-and-nav-sdk-android-map-display
 description: Displays and configures the TomTom map with Jetpack Compose in an Android app that uses the TomTom Maps and Navigation SDK (NavSDK). Use when adding the TomTomMap composable, setting up MapDisplayInfrastructure, configuring the camera, map style, markers, layers, or gestures, or reviewing and troubleshooting code built on the NavSDK Map Display module, including map crashes. Not for adding the TomTom Maven repository, the SDK flavor, or the API key to the Gradle build (use maps-and-nav-sdk-android-project-setup), not for calling TomTomSdk.initialize (use maps-and-nav-sdk-android-initializing-the-sdk), not for planning a route (use maps-and-nav-sdk-android-route-planning), not for navigating a route or drawing the navigation session on the map (use maps-and-nav-sdk-android-turn-by-turn-navigation), and not for search (use maps-and-nav-sdk-android-search).
+license: Complete terms in LICENSE
+metadata:
+  last-updated: '2026-11-17'
 ---
 
 # TomTom Maps and Navigation SDK for Android – Map Display Skill

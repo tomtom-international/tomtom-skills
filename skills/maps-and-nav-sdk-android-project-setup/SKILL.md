@@ -1,6 +1,9 @@
 ---
 name: maps-and-nav-sdk-android-project-setup
 description: Sets up a new or existing Android Studio project to use the TomTom Maps and Navigation SDK (NavSDK) for Android. Use when adding NavSDK to an Android app, configuring the TomTom Maven repository and the com.tomtom.sdk Gradle dependencies, choosing the SDK flavor with missingDimensionStrategy, storing the TomTom API key in the Gradle build, or troubleshooting NavSDK dependency resolution. Not for calling TomTomSdk.initialize at runtime (use maps-and-nav-sdk-android-initializing-the-sdk), not for displaying or configuring the map (use maps-and-nav-sdk-android-map-display), not for planning a route (use maps-and-nav-sdk-android-route-planning), not for navigating a route (use maps-and-nav-sdk-android-turn-by-turn-navigation), and not for search (use maps-and-nav-sdk-android-search).
+license: Complete terms in LICENSE
+metadata:
+  last-updated: '2026-11-17'
 ---
 
 # TomTom Maps and Navigation SDK for Android – Project Setup Skill

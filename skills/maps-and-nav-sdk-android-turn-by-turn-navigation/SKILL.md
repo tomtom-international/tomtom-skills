@@ -1,6 +1,9 @@
 ---
 name: maps-and-nav-sdk-android-turn-by-turn-navigation
 description: Runs turn-by-turn navigation with the TomTom Maps and Navigation SDK (NavSDK) Navigation module in an Android app. Use when starting or stopping a navigation session with TomTomSdk.navigation, NavigationOptions, and a RoutePlan, showing the route and the navigation session on the Compose map with NavigationVisualization, listening to route progress, guidance instructions, lane guidance, announcements, route deviation, replanning, or waypoint and destination arrival, or reviewing and troubleshooting code built on the NavSDK Navigation module. Not for adding the TomTom Maven repository, the SDK flavor, or the API key to the Gradle build (use maps-and-nav-sdk-android-project-setup), not for calling TomTomSdk.initialize (use maps-and-nav-sdk-android-initializing-the-sdk), not for adding or configuring the map itself (use maps-and-nav-sdk-android-map-display), not for planning a route without navigating it (use maps-and-nav-sdk-android-route-planning), and not for search (use maps-and-nav-sdk-android-search).
+license: Complete terms in LICENSE
+metadata:
+  last-updated: '2026-11-17'
 ---
 
 # TomTom Maps and Navigation SDK for Android – Turn-by-Turn Navigation Skill

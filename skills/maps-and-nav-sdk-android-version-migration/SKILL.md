@@ -2,6 +2,9 @@
 name: maps-and-nav-sdk-android-version-migration
 description: Use when asked to upgrade, bump, or migrate the NavSDK or TomTom Maps and Navigation SDK dependency in an Android project. Migrates the project between NavSDK versions, including across major-version boundaries, with every change traced to an exact quoted source and nothing applied without integrator approval. Does not build or run tests; verification stays with the integrator.
 allowed-tools: Read, Edit, Write, Grep, Bash, AskUserQuestion
+license: Complete terms in LICENSE
+metadata:
+  last-updated: '2026-11-17'
 ---
 
 # TomTom Maps and Navigation SDK for Android – Version Migration Skill
