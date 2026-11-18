@@ -31,7 +31,7 @@ The skills follow the open [Agent Skills specification](https://agentskills.io),
 
 ## Install the skills
 
-You can install the skills with the `skills` CLI or manually. We recommend the `skills` CLI, because it installs the skills in the right folder for your agent and keeps them up to date.
+You can install the skills with the `skills` CLI or manually. We recommend the `skills` CLI, as this will make sure skills are both kept up to date and appropriately placed in your directory structure for your agent to find.
 
 ### Skills CLI
 

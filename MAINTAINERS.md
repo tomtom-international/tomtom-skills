@@ -18,11 +18,11 @@ limitations under the License.
 
 The following TomTom employees maintain this project:
 
-* Alejandro Laprea
-* Jhon Trujillo Ortega
-* Juan Carlos Peñalver
-* Nacho Salinas
-* Turlough Mullan
+* [Alejandro Laprea](https://github.com/AlejandroLaprea-TomTom)
+* [Jhon Trujillo Ortega](https://github.com/JhonOrtega-tomtom)
+* [Juan Carlos Peñalver](https://github.com/juanpanos-tomtom)
+* [Nacho Salinas](https://github.com/NachoSanchez-TomTom)
+* [Turlough Mullan](https://github.com/TurloughMullan-TomTom)
 
 ## Responsibilities
 

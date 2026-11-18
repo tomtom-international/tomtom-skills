@@ -16,19 +16,18 @@ limitations under the License.
 
 # Contribution guidelines
 
-Thank you for considering contributing to our project. Unfortunately, at this time, we are unable to accept external contributions for merging into the main branch.
+Thank you for your interest in TomTom AI Skills. An internal TomTom team maintains the skills, and this repository does not accept pull requests from external contributors.
 
-## Policy on Contributions
+## How to contribute
 
-Our project is managed by an internal team with specific development protocols. While we appreciate and welcome pull requests from external contributors, we are unable to merge them directly into the main branch.
+You can help us by [opening an issue](https://github.com/tomtom-international/tomtom-ai-skills/issues/new):
 
-## Ways to support
+- **Report a problem** with a skill. Include the skill name, the agent you used, the SDK version, and what went wrong.
+- **Suggest** a new skill or an improvement to an existing one.
 
-Although we can't accept direct contributions for merging, there are other ways to support the project:
+## Other ways to support
 
-- **Feedback**: We highly value feedback. If you have suggestions, encounter issues, or wish to provide insights, please consider
-  [opening an issue](https://github.com/tomtom-international/tomtom-ai-skills/issues/new). Your feedback helps us improve.
-- **Advocacy**: Help us broaden our reach by promoting our project within relevant communities or platforms.
-- **Acknowledgment**: If our project has been beneficial to you, you can show your support by starring the project on our repository.
+- **Advocacy**: Help us broaden our reach by promoting the project within relevant communities or platforms.
+- **Acknowledgment**: If the project has been useful to you, star the repository.
 
 Thank you for your understanding and continued interest in our project.
