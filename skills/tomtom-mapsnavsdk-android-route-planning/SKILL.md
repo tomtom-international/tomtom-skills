@@ -1,12 +1,12 @@
 ---
-name: maps-and-nav-sdk-android-map-display
-description: Displays and configures the TomTom map with Jetpack Compose in an Android app that uses the TomTom Maps and Navigation SDK (NavSDK). Use when adding the TomTomMap composable, setting up MapDisplayInfrastructure, configuring the camera, map style, markers, layers, or gestures, or reviewing and troubleshooting code built on the NavSDK Map Display module, including map crashes. Not for adding the TomTom Maven repository, the SDK flavor, or the API key to the Gradle build (use maps-and-nav-sdk-android-project-setup), not for calling TomTomSdk.initialize (use maps-and-nav-sdk-android-initializing-the-sdk), not for planning a route (use maps-and-nav-sdk-android-route-planning), not for navigating a route or drawing the navigation session on the map (use maps-and-nav-sdk-android-turn-by-turn-navigation), and not for search (use maps-and-nav-sdk-android-search).
+name: tomtom-mapsnavsdk-android-route-planning
+description: Plans routes with the TomTom Maps and Navigation SDK (NavSDK) Routing module in an Android app. Use when creating a RoutePlanner with TomTomSdk.createRoutePlanner, building route planning options with an itinerary, waypoints, avoid options, a vehicle, or a departure or arrival time, planning alternative routes, EV routes, route sections, custom routes, importing or exporting routes, or routes reconstructed from a polyline, or reviewing and troubleshooting code built on the NavSDK Routing module, including RoutingFailure errors. Not for adding the TomTom Maven repository, the SDK flavor, or the API key to the Gradle build (use tomtom-mapsnavsdk-android-project-setup), not for calling TomTomSdk.initialize (use tomtom-mapsnavsdk-android-initializing-the-sdk), not for drawing the route on the map (use tomtom-mapsnavsdk-android-map-display), not for navigating the route (use tomtom-mapsnavsdk-android-turn-by-turn-navigation), and not for search (use tomtom-mapsnavsdk-android-search).
 license: Complete terms in LICENSE
 metadata:
   last-updated: '2026-11-23'
 ---
 
-# TomTom Maps and Navigation SDK for Android – Map Display Skill
+# TomTom Maps and Navigation SDK for Android – Route Planning Skill
 
 ## General instructions for all Maps and Navigation SDK skills
 
@@ -27,7 +27,7 @@ Before any version check or implementation step, verify that the TomTom develope
 This skill was published for NavSDK **2.7.2**, and the online guides it points to describe that version.
 
 1. Determine which NavSDK version the project uses: check the `com.tomtom.sdk` dependency versions in the Gradle version catalog (`gradle/libs.versions.toml`) or in the module build files.
-2. If the project uses a version older than 2.7.2, tell the user that the project uses an outdated NavSDK version and that guidance from the online guides may not match the project's APIs or compile against them. Recommend upgrading to 2.7.2 with the `maps-and-nav-sdk-android-version-migration` skill.
+2. If the project uses a version older than 2.7.2, tell the user that the project uses an outdated NavSDK version and that guidance from the online guides may not match the project's APIs or compile against them. Recommend upgrading to 2.7.2 with the `tomtom-mapsnavsdk-android-version-migration` skill.
 3. If the project uses a version newer than 2.7.2, tell the user that the installed skills are outdated and that they should install the skills published for their NavSDK release.
 
 Do not mix guidance across versions without telling the user.
@@ -97,15 +97,15 @@ Prerequisites include:
     - If the build fails with any other error, do not change any file and do not try to fix the errors. Stop, show the user the errors, ask them to fix the errors, and then ask to run the skill again.
     - If no build command can run and the user has not shared output, continue. In your final reply, state that no baseline build ran before your changes.
 
-2. Project Setup: Validate that the project has been configured according to the maps-and-nav-sdk-android-project-setup skill, if it exists, or according to the recommended https://docs.tomtom.com/navigation/android/getting-started/project-setup.md guide. If the project is not correctly configured, instruct the user to complete the setup with the maps-and-nav-sdk-android-project-setup skill, or with the project setup guide if that skill is not installed, before proceeding.
+2. Project Setup: Validate that the project has been configured according to the tomtom-mapsnavsdk-android-project-setup skill, if it exists, or according to the recommended https://docs.tomtom.com/navigation/android/getting-started/project-setup.md guide. If the project is not correctly configured, instruct the user to complete the setup with the tomtom-mapsnavsdk-android-project-setup skill, or with the project setup guide if that skill is not installed, before proceeding.
 
-3. SDK Initialization: Validate that the SDK has been initialized according to the maps-and-nav-sdk-android-initializing-the-sdk skill, if it exists, or according to the recommended https://docs.tomtom.com/navigation/android/getting-started/initializing-and-configuring-the-sdk.md guide. If the SDK is not correctly initialized, instruct the user to initialize it with the maps-and-nav-sdk-android-initializing-the-sdk skill, or with the initialization guide if that skill is not installed, before proceeding.
+3. SDK Initialization: Validate that the SDK has been initialized according to the tomtom-mapsnavsdk-android-initializing-the-sdk skill, if it exists, or according to the recommended https://docs.tomtom.com/navigation/android/getting-started/initializing-and-configuring-the-sdk.md guide. If the SDK is not correctly initialized, instruct the user to initialize it with the tomtom-mapsnavsdk-android-initializing-the-sdk skill, or with the initialization guide if that skill is not installed, before proceeding.
 
-If a prerequisite in step 2 or step 3 is missing, stop. Do not add map, setup, or initialization code. Tell the user which prerequisite is missing and which skill or guide completes it.
+If a prerequisite in step 2 or step 3 is missing, stop. Do not add route planning, setup, or initialization code. Tell the user which prerequisite is missing and which skill or guide completes it.
 
 ### Implementation
 
-1. Follow the instructions provided in the official SDK documentation: [TomTom Maps and Navigation SDK - Displaying your first map](https://docs.tomtom.com/navigation/android/getting-started/displaying-your-first-map.md) and implement the requested functionality according to this guide, using the official code samples whenever available. For other map features, use only the guides whose URL contains `navigation/android/guides/map-display/map-display-for-compose`. The other `map-display` guides describe the older Fragment and XML API. This skill covers only map display. Do not implement project setup, SDK initialization, search, route planning, or navigation features. If the user asks for them, recommend the skill for that feature.
+1. Follow the instructions provided in the official SDK documentation: [TomTom Maps and Navigation SDK - Routing quickstart](https://docs.tomtom.com/navigation/android/guides/routing/quickstart.md) and implement the requested functionality according to this guide, using the official code samples whenever available. For other routing features, such as planning a route with options, route sections, alternative routes, custom routes, importing and exporting routes, reconstructing a route from a polyline, and EV routes, use the guides whose URL contains `navigation/android/guides/routing`. This skill covers only route planning. Do not implement project setup, SDK initialization, map display, search, or navigation features. If the user asks for them, recommend the skill for that feature.
 
 2. Build the project again to verify the changes with the same command used during the prerequisites. If the prerequisite step found no command that could run, do not try another command. Ask the user to build the project and share the build output.
 

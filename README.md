@@ -77,12 +77,12 @@ The following table lists the skills folders of common agents. For other agents,
 
 ## Use the skills
 
-Your agent loads a skill automatically when your request matches what the skill covers. For example, "add search to my Android app" loads `maps-and-nav-sdk-android-search`.
+Your agent loads a skill automatically when your request matches what the skill covers. For example, "add search to my Android app" loads `tomtom-mapsnavsdk-android-search`.
 
 You can also call a skill by name, followed by your request:
 
 ```text
-/maps-and-nav-sdk-android-search update the searchClick method to search for EV charging stations nearby
+/tomtom-mapsnavsdk-android-search update the searchClick method to search for EV charging stations nearby
 ```
 
 ## Available skills
@@ -93,15 +93,15 @@ Before you start, you need a TomTom API key and access to the SDK. See [Getting 
 
 | Skill | Description |
 | --- | --- |
-| [`maps-and-nav-sdk-android-project-setup`](skills/maps-and-nav-sdk-android-project-setup/SKILL.md) | Sets up an Android Studio project with the SDK dependencies. |
-| [`maps-and-nav-sdk-android-initializing-the-sdk`](skills/maps-and-nav-sdk-android-initializing-the-sdk/SKILL.md) | Initializes and configures the SDK in your app. |
-| [`maps-and-nav-sdk-android-map-display`](skills/maps-and-nav-sdk-android-map-display/SKILL.md) | Displays the map and customizes how it looks. |
-| [`maps-and-nav-sdk-android-search`](skills/maps-and-nav-sdk-android-search/SKILL.md) | Adds search features such as fuzzy search, autocomplete, and POI search. |
-| [`maps-and-nav-sdk-android-route-planning`](skills/maps-and-nav-sdk-android-route-planning/SKILL.md) | Plans routes, including alternative routes and EV routes. |
-| [`maps-and-nav-sdk-android-turn-by-turn-navigation`](skills/maps-and-nav-sdk-android-turn-by-turn-navigation/SKILL.md) | Adds turn-by-turn navigation along a planned route. |
-| [`maps-and-nav-sdk-android-version-migration`](skills/maps-and-nav-sdk-android-version-migration/SKILL.md) | Migrates your project to a newer SDK version, with your approval for each change. |
+| [`tomtom-mapsnavsdk-android-project-setup`](skills/tomtom-mapsnavsdk-android-project-setup/SKILL.md) | Sets up an Android Studio project with the SDK dependencies. |
+| [`tomtom-mapsnavsdk-android-initializing-the-sdk`](skills/tomtom-mapsnavsdk-android-initializing-the-sdk/SKILL.md) | Initializes and configures the SDK in your app. |
+| [`tomtom-mapsnavsdk-android-map-display`](skills/tomtom-mapsnavsdk-android-map-display/SKILL.md) | Displays the map and customizes how it looks. |
+| [`tomtom-mapsnavsdk-android-search`](skills/tomtom-mapsnavsdk-android-search/SKILL.md) | Adds search features such as fuzzy search, autocomplete, and POI search. |
+| [`tomtom-mapsnavsdk-android-route-planning`](skills/tomtom-mapsnavsdk-android-route-planning/SKILL.md) | Plans routes, including alternative routes and EV routes. |
+| [`tomtom-mapsnavsdk-android-turn-by-turn-navigation`](skills/tomtom-mapsnavsdk-android-turn-by-turn-navigation/SKILL.md) | Adds turn-by-turn navigation along a planned route. |
+| [`tomtom-mapsnavsdk-android-version-migration`](skills/tomtom-mapsnavsdk-android-version-migration/SKILL.md) | Migrates your project to a newer SDK version, with your approval for each change. |
 
-Each skill states the SDK version it was written for. If your project uses a different version, the skill warns you and offers to run `maps-and-nav-sdk-android-version-migration`.
+Each skill states the SDK version it was written for. If your project uses a different version, the skill warns you and offers to run `tomtom-mapsnavsdk-android-version-migration`.
 
 ## Feedback and contributions
 

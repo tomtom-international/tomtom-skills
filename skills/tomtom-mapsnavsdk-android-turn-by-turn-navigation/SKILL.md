@@ -1,12 +1,12 @@
 ---
-name: maps-and-nav-sdk-android-search
-description: Implements search with the TomTom Maps and Navigation SDK (NavSDK) Search module in an Android app. Use when creating a Search instance with TomTomSdk.createSearch, running fuzzy text, category, brand, along-route, or geometry-filtered searches, autocomplete, POI details, reverse geocoding, EV charging station search, or EV POI details, or reviewing and troubleshooting code built on the NavSDK Search module, including SearchFailure errors. Not for adding the TomTom Maven repository, the SDK flavor, or the API key to the Gradle build (use maps-and-nav-sdk-android-project-setup), not for calling TomTomSdk.initialize (use maps-and-nav-sdk-android-initializing-the-sdk), not for displaying or configuring the map (use maps-and-nav-sdk-android-map-display), not for planning a route (use maps-and-nav-sdk-android-route-planning), and not for navigating a route (use maps-and-nav-sdk-android-turn-by-turn-navigation).
+name: tomtom-mapsnavsdk-android-turn-by-turn-navigation
+description: Runs turn-by-turn navigation with the TomTom Maps and Navigation SDK (NavSDK) Navigation module in an Android app. Use when starting or stopping a navigation session with TomTomSdk.navigation, NavigationOptions, and a RoutePlan, showing the route and the navigation session on the Compose map with NavigationVisualization, listening to route progress, guidance instructions, lane guidance, announcements, route deviation, replanning, or waypoint and destination arrival, or reviewing and troubleshooting code built on the NavSDK Navigation module. Not for adding the TomTom Maven repository, the SDK flavor, or the API key to the Gradle build (use tomtom-mapsnavsdk-android-project-setup), not for calling TomTomSdk.initialize (use tomtom-mapsnavsdk-android-initializing-the-sdk), not for adding or configuring the map itself (use tomtom-mapsnavsdk-android-map-display), not for planning a route without navigating it (use tomtom-mapsnavsdk-android-route-planning), and not for search (use tomtom-mapsnavsdk-android-search).
 license: Complete terms in LICENSE
 metadata:
   last-updated: '2026-11-23'
 ---
 
-# TomTom Maps and Navigation SDK for Android – Search Skill
+# TomTom Maps and Navigation SDK for Android – Turn-by-Turn Navigation Skill
 
 ## General instructions for all Maps and Navigation SDK skills
 
@@ -27,7 +27,7 @@ Before any version check or implementation step, verify that the TomTom develope
 This skill was published for NavSDK **2.7.2**, and the online guides it points to describe that version.
 
 1. Determine which NavSDK version the project uses: check the `com.tomtom.sdk` dependency versions in the Gradle version catalog (`gradle/libs.versions.toml`) or in the module build files.
-2. If the project uses a version older than 2.7.2, tell the user that the project uses an outdated NavSDK version and that guidance from the online guides may not match the project's APIs or compile against them. Recommend upgrading to 2.7.2 with the `maps-and-nav-sdk-android-version-migration` skill.
+2. If the project uses a version older than 2.7.2, tell the user that the project uses an outdated NavSDK version and that guidance from the online guides may not match the project's APIs or compile against them. Recommend upgrading to 2.7.2 with the `tomtom-mapsnavsdk-android-version-migration` skill.
 3. If the project uses a version newer than 2.7.2, tell the user that the installed skills are outdated and that they should install the skills published for their NavSDK release.
 
 Do not mix guidance across versions without telling the user.
@@ -97,15 +97,47 @@ Prerequisites include:
     - If the build fails with any other error, do not change any file and do not try to fix the errors. Stop, show the user the errors, ask them to fix the errors, and then ask to run the skill again.
     - If no build command can run and the user has not shared output, continue. In your final reply, state that no baseline build ran before your changes.
 
-2. Project Setup: Validate that the project has been configured according to the maps-and-nav-sdk-android-project-setup skill, if it exists, or according to the recommended https://docs.tomtom.com/navigation/android/getting-started/project-setup.md guide. If the project is not correctly configured, instruct the user to complete the setup with the maps-and-nav-sdk-android-project-setup skill, or with the project setup guide if that skill is not installed, before proceeding.
+2. Project Setup: Validate that the project has been configured according to the tomtom-mapsnavsdk-android-project-setup skill, if it exists, or according to the recommended https://docs.tomtom.com/navigation/android/getting-started/project-setup.md guide. If the project is not correctly configured, instruct the user to complete the setup with the tomtom-mapsnavsdk-android-project-setup skill, or with the project setup guide if that skill is not installed, before proceeding.
 
-3. SDK Initialization: Validate that the SDK has been initialized according to the maps-and-nav-sdk-android-initializing-the-sdk skill, if it exists, or according to the recommended https://docs.tomtom.com/navigation/android/getting-started/initializing-and-configuring-the-sdk.md guide. If the SDK is not correctly initialized, instruct the user to initialize it with the maps-and-nav-sdk-android-initializing-the-sdk skill, or with the initialization guide if that skill is not installed, before proceeding.
+3. SDK Initialization: Validate that the SDK has been initialized according to the tomtom-mapsnavsdk-android-initializing-the-sdk skill, if it exists, or according to the recommended https://docs.tomtom.com/navigation/android/getting-started/initializing-and-configuring-the-sdk.md guide. If the SDK is not correctly initialized, instruct the user to initialize it with the tomtom-mapsnavsdk-android-initializing-the-sdk skill, or with the initialization guide if that skill is not installed, before proceeding.
 
-If a prerequisite in step 2 or step 3 is missing, stop. Do not add search, setup, or initialization code. Tell the user which prerequisite is missing and which skill or guide completes it.
+4. Map Display: Validate that the application shows a Compose map according to the tomtom-mapsnavsdk-android-map-display skill, if it exists, or according to the recommended https://docs.tomtom.com/navigation/android/getting-started/displaying-your-first-map.md guide. The route and the navigation session are drawn on that map. If no map is shown, instruct the user to add the map with the tomtom-mapsnavsdk-android-map-display skill, or with the map display guide if that skill is not installed, before proceeding.
+
+5. Route Planning: Validate that the application plans a route according to the tomtom-mapsnavsdk-android-route-planning skill, if it exists, or according to the recommended https://docs.tomtom.com/navigation/android/guides/routing/quickstart.md guide. If the application does not plan routes, instruct the user to add route planning with the tomtom-mapsnavsdk-android-route-planning skill, or with the routing quickstart guide if that skill is not installed, before proceeding.
+
+If a prerequisite in steps 2 to 5 is missing, stop. Do not add navigation, setup, initialization, map, or route planning code. Tell the user which prerequisite is missing and which skill or guide completes it.
 
 ### Implementation
 
-1. Follow the instructions provided in the official SDK documentation: [TomTom Maps and Navigation SDK - Search quickstart](https://docs.tomtom.com/navigation/android/guides/search/quickstart.md) and implement the requested functionality according to this guide, using the official code samples whenever available. For other search features, such as finding a location, POI details, reverse geocoding, EV search, and EV POI details, use the guides whose URL contains `navigation/android/guides/search`. This skill covers only search. Do not implement project setup, SDK initialization, map display, route planning, or navigation features. If the user asks for them, recommend the skill for that feature.
+1. Follow the instructions provided in the official SDK documentation: [TomTom Maps and Navigation SDK - Turn-by-turn navigation quickstart](https://docs.tomtom.com/navigation/android/guides/navigation/quickstart.md) and implement the requested functionality according to this guide, using the official code samples whenever available.
+
+   Read the quickstart together with the guides below. List their index entries with this command. It keeps only the routing and navigation entries of the index whose title is one of the five guides below:
+
+    ```bash
+    curl -s https://docs.tomtom.com/llms.txt \
+      | grep -E 'navigation/android/guides/(routing|navigation)/' \
+      | grep -E '^- \[(Planning a route|Turn-by-turn instructions|Turn-by-turn navigation quickstart|Turn-by-turn navigation|Safety locations visualization \(Compose\))\]'
+    ```
+
+   The command prints the five entries in index order. Fetch the URL of each entry with `curl -s <url>`, in the order below, which goes from planning the route to running and showing a navigation session:
+
+    1. Planning a route: `RoutePlanner`, `Itinerary`, waypoints, and `RoutePlanningOptions`.
+    2. Turn-by-turn instructions: the route planning options a route needs before navigation can produce instructions and lane guidance.
+    3. Turn-by-turn navigation quickstart: `TomTomSdk.navigation` and starting the navigation session.
+    4. Turn-by-turn navigation: listeners, starting and stopping navigation, `setActiveRoutePlan`, lane-level guidance, and arrival.
+    5. Safety locations visualization (Compose): the page that shows `NavigationVisualization` and `NavigationVisualizationInfrastructure`, which draw both the route and the navigation session on the map.
+
+   Retrieve other guides only when the task needs them. List the navigation, routing, and location entries of the index, each with its one-line description, with this command:
+
+    ```bash
+    curl -s https://docs.tomtom.com/llms.txt \
+      | grep -E 'navigation/android/guides/(navigation|routing|location)/'
+    ```
+
+    - Fetch with `curl -s <url>` only the pages whose description matches the task, such as replanning, voice instructions, traffic on the route, location permissions, or a custom `LocationProvider`. Do not retrieve the other pages up front, because most of them are unrelated to a first navigation session.
+    - For traffic and safety locations, use only the pages whose URL contains `navigation-visualization-for-compose`. The top-level traffic and safety locations pages describe the Views API and declare a different visualization artifact.
+
+   This skill covers only turn-by-turn navigation. Do not implement project setup, SDK initialization, map display, route planning, or search features. There are two exceptions, both described in step 2: adding `guidanceOptions` to the existing route planning options, and adding the location permission. If the user asks for the other features, recommend the skill for that feature.
 
 2. Build the project again to verify the changes with the same command used during the prerequisites. If the prerequisite step found no command that could run, do not try another command. Ask the user to build the project and share the build output.
 
