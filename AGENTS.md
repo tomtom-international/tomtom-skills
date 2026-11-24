@@ -44,7 +44,7 @@ All skills live directly under `skills/`, one folder per skill. There are no pro
 
 ## Available skills
 
-The [README](README.md#available-skills) lists the available skills, grouped by product. Skills for the Maps and Navigation SDK for Android use the prefix `tomtom-mapsnavsdk-android-`.
+The [README](README.md#available-skills) lists the available skills, grouped by product.
 
 The skills point to each other. The `description` of each skill says what it does not cover and which skill to use instead. Follow those pointers rather than stretching one skill to cover another skill's task.
 
