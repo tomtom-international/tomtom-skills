@@ -20,14 +20,14 @@ This file tells AI coding agents what this repository contains and how to work w
 
 ## What this repository is
 
-`tomtom-international/tomtom-ai-skills` holds the official TomTom skills for AI coding agents. Each skill is a folder with a `SKILL.md` file that follows the [Agent Skills specification](https://agentskills.io). A skill teaches an agent how to build with one TomTom product, following the official TomTom guides.
+`tomtom-international/tomtom-skills` holds the official TomTom skills for AI coding agents. Each skill is a folder with a `SKILL.md` file that follows the [Agent Skills specification](https://agentskills.io). A skill teaches an agent how to build with one TomTom product, following the official TomTom guides.
 
 The repository holds skills only. It has no application code, build, or tests.
 
 ## Repository layout
 
 ```text
-tomtom-ai-skills/
+tomtom-skills/
 ├── README.md          # Product list and install instructions for humans
 ├── AGENTS.md          # This file
 ├── CONTRIBUTING.md    # How to give feedback
@@ -64,10 +64,10 @@ When a user asks you to install TomTom skills, use the [`skills` CLI](https://gi
 
 ```bash
 # Install one skill in the current project.
-npx skills add tomtom-international/tomtom-ai-skills --skill <skill-name>
+npx skills add tomtom-international/tomtom-skills --skill <skill-name>
 
 # List the skills in this repository.
-npx skills add tomtom-international/tomtom-ai-skills --list
+npx skills add tomtom-international/tomtom-skills --list
 
 # Update the installed skills.
 npx skills update

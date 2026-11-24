@@ -40,17 +40,17 @@ The [`skills` CLI](https://github.com/vercel-labs/skills) runs with `npx`, so yo
 Run the following command from the root folder of your project. The CLI asks which skills to install and for which agents.
 
 ```bash
-npx skills add tomtom-international/tomtom-ai-skills
+npx skills add tomtom-international/tomtom-skills
 ```
 
 Other common commands:
 
 | Action | Command |
 | --- | --- |
-| List the skills in this repository | `npx skills add tomtom-international/tomtom-ai-skills --list` |
-| Install one skill | `npx skills add tomtom-international/tomtom-ai-skills --skill <skill-name>` |
-| Install all skills | `npx skills add tomtom-international/tomtom-ai-skills --all` |
-| Install for one agent only | `npx skills add tomtom-international/tomtom-ai-skills -a claude-code` |
+| List the skills in this repository | `npx skills add tomtom-international/tomtom-skills --list` |
+| Install one skill | `npx skills add tomtom-international/tomtom-skills --skill <skill-name>` |
+| Install all skills | `npx skills add tomtom-international/tomtom-skills --all` |
+| Install for one agent only | `npx skills add tomtom-international/tomtom-skills -a claude-code` |
 | List the installed skills | `npx skills list` |
 | Update the installed skills | `npx skills update` |
 | Remove a skill | `npx skills remove <skill-name>` |
@@ -62,9 +62,9 @@ By default, the CLI installs the skills in the current project. Add `-g` to inst
 Clone this repository and copy the skills you need into the skills folder of your agent:
 
 ```bash
-git clone https://github.com/tomtom-international/tomtom-ai-skills.git
+git clone https://github.com/tomtom-international/tomtom-skills.git
 mkdir -p <skills-folder>
-cp -r tomtom-ai-skills/skills/<skill-name> <skills-folder>
+cp -r tomtom-skills/skills/<skill-name> <skills-folder>
 ```
 
 The following table lists the skills folders of common agents. For other agents, check the documentation of your agent.
@@ -105,7 +105,7 @@ Each skill states the SDK version it was written for. If your project uses a dif
 
 ## Feedback and contributions
 
-We welcome feedback. To report a problem with a skill or suggest a new one, [open an issue](https://github.com/tomtom-international/tomtom-ai-skills/issues). The repository does not accept pull requests. See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
+We welcome feedback. To report a problem with a skill or suggest a new one, [open an issue](https://github.com/tomtom-international/tomtom-skills/issues). The repository does not accept pull requests. See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
 For contact information, see [MAINTAINERS.md](MAINTAINERS.md).
 
