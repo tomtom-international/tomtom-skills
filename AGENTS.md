@@ -44,52 +44,29 @@ All skills live directly under `skills/`, one folder per skill. There are no pro
 
 ## Available skills
 
-### Maps and Navigation SDK for Android (prefix `tomtom-mapsnavsdk-android-`)
-
-| Skill | Use it to |
-| --- | --- |
-| `tomtom-mapsnavsdk-android-project-setup` | Add the SDK to an Android Studio project: the TomTom Maven repository, the `com.tomtom.sdk` dependencies, the SDK flavor, and the API key. |
-| `tomtom-mapsnavsdk-android-initializing-the-sdk` | Call `TomTomSdk.initialize` and create the `SdkConfiguration`. |
-| `tomtom-mapsnavsdk-android-map-display` | Add the `TomTomMap` composable and configure the camera, style, markers, layers, and gestures. |
-| `tomtom-mapsnavsdk-android-search` | Add fuzzy search, autocomplete, POI search, reverse geocoding, and EV charging station search. |
-| `tomtom-mapsnavsdk-android-route-planning` | Plan routes, including alternative routes, EV routes, and routes with waypoints. |
-| `tomtom-mapsnavsdk-android-turn-by-turn-navigation` | Start a navigation session and listen to route progress, guidance, and arrival. |
-| `tomtom-mapsnavsdk-android-version-migration` | Migrate a project to a newer SDK version, with the user's approval for each change. |
+The [README](README.md#available-skills) lists the available skills, grouped by product. Skills for the Maps and Navigation SDK for Android use the prefix `tomtom-mapsnavsdk-android-`.
 
 The skills point to each other. The `description` of each skill says what it does not cover and which skill to use instead. Follow those pointers rather than stretching one skill to cover another skill's task.
 
 ## Installing skills for a user
 
-When a user asks you to install TomTom skills, use the [`skills` CLI](https://github.com/vercel-labs/skills). It needs Node.js.
+When a user asks you to install TomTom skills, use the [`skills` CLI](https://github.com/vercel-labs/skills), as described in the [README](README.md#install-the-skills). Install only the skills the task needs, not the whole repository.
 
-```bash
-# Install one skill in the current project.
-npx skills add tomtom-international/tomtom-skills --skill <skill-name>
-
-# List the skills in this repository.
-npx skills add tomtom-international/tomtom-skills --list
-
-# Update the installed skills.
-npx skills update
-```
-
-Add `-g` to install for all the user's projects instead of only the current one. Add `-a <agent>` (for example `-a claude-code`) to install for one agent only. Install only the skills the task needs, not the whole repository.
-
-If the user can't run `npx`, copy the skill folder from `skills/<skill-name>/` into the agent's skills folder. The [README](README.md#manual-installation) lists the folders for common agents.
+If the user can't run `npx`, follow the [manual installation](README.md#manual-installation) steps in the README.
 
 ## Using a skill
 
 - Read the whole `SKILL.md` before you change any code, and follow its steps in order.
 - Load a file from `references/` or run a script from `scripts/` only when `SKILL.md` tells you to.
 - Each skill states the SDK version it was written for. If the user's project uses a different version, warn the user and offer the product's version migration skill, for example `tomtom-mapsnavsdk-android-version-migration`.
-- Each skill links the official TomTom documentation guides needed to implement the requested functionality. 
+- Each skill links the official TomTom documentation guides needed to implement the requested functionality.
 - A TomTom API key is a secret. Never write it into source files or commit it. The setup skills show where to store it.
 
 ## Changing this repository
 
 Do not edit the skills in this repository, and do not open pull requests. The repository does not accept them.
 
-To report a problem or suggest a skill, open an issue as described in [CONTRIBUTING.md](CONTRIBUTING.md). Include the skill name, the agent you used, the SDK version, and what went wrong.
+To report a problem or suggest a skill, open an issue as described in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Skill conventions
 
