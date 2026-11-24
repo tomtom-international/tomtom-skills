@@ -20,7 +20,7 @@ Thank you for your interest in TomTom AI Skills. An internal TomTom team maintai
 
 ## How to contribute
 
-You can help us by [opening an issue](https://github.com/tomtom-international/tomtom-ai-skills/issues/new):
+You can help us by [opening an issue](https://github.com/tomtom-international/tomtom-skills/issues/new):
 
 - **Report a problem** with a skill. Include the skill name, the agent you used, the SDK version, and what went wrong.
 - **Suggest** a new skill or an improvement to an existing one.
