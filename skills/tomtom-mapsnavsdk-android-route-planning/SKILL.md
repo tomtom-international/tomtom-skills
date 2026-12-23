@@ -3,7 +3,7 @@ name: tomtom-mapsnavsdk-android-route-planning
 description: Plans routes with the TomTom Maps and Navigation SDK (NavSDK) Routing module in an Android app. Use when creating a RoutePlanner with TomTomSdk.createRoutePlanner, building route planning options with an itinerary, waypoints, avoid options, a vehicle, or a departure or arrival time, planning alternative routes, EV routes, route sections, custom routes, importing or exporting routes, or routes reconstructed from a polyline, or reviewing and troubleshooting code built on the NavSDK Routing module, including RoutingFailure errors. Not for adding the TomTom Maven repository, the SDK flavor, or the API key to the Gradle build (use tomtom-mapsnavsdk-android-project-setup), not for calling TomTomSdk.initialize (use tomtom-mapsnavsdk-android-initializing-the-sdk), not for drawing the route on the map (use tomtom-mapsnavsdk-android-map-display), not for navigating the route (use tomtom-mapsnavsdk-android-turn-by-turn-navigation), and not for search (use tomtom-mapsnavsdk-android-search).
 license: Apache-2.0
 metadata:
-  last-updated: '2026-12-04'
+  last-updated: '2026-12-23'
   sdk-version: '2.7.2'
 ---
 

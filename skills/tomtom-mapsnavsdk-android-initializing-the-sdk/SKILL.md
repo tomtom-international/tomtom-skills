@@ -3,7 +3,7 @@ name: tomtom-mapsnavsdk-android-initializing-the-sdk
 description: Initializes and configures the TomTom Maps and Navigation SDK (NavSDK) at runtime in an Android app. Use when calling TomTomSdk.initialize, creating the SdkConfiguration for online or offline navigation, providing telemetry user consent, choosing where to place the initialization call (Activity, ViewModel, or dependency injection), accessing SDK components through TomTomSdk, or handling IllegalStateException and TomTomSdkFailure errors from initialization. Not for adding the TomTom Maven repository, the SDK flavor, or the API key to the Gradle build (use tomtom-mapsnavsdk-android-project-setup), not for displaying or configuring the map (use tomtom-mapsnavsdk-android-map-display), not for planning a route (use tomtom-mapsnavsdk-android-route-planning), not for navigating a route (use tomtom-mapsnavsdk-android-turn-by-turn-navigation), and not for search (use tomtom-mapsnavsdk-android-search).
 license: Apache-2.0
 metadata:
-  last-updated: '2026-12-04'
+  last-updated: '2026-12-23'
   sdk-version: '2.7.2'
 ---
 

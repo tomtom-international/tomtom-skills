@@ -3,7 +3,7 @@ name: tomtom-mapsnavsdk-android-search
 description: Implements search with the TomTom Maps and Navigation SDK (NavSDK) Search module in an Android app. Use when creating a Search instance with TomTomSdk.createSearch, running fuzzy text, category, brand, along-route, or geometry-filtered searches, autocomplete, POI details, reverse geocoding, EV charging station search, or EV POI details, or reviewing and troubleshooting code built on the NavSDK Search module, including SearchFailure errors. Not for adding the TomTom Maven repository, the SDK flavor, or the API key to the Gradle build (use tomtom-mapsnavsdk-android-project-setup), not for calling TomTomSdk.initialize (use tomtom-mapsnavsdk-android-initializing-the-sdk), not for displaying or configuring the map (use tomtom-mapsnavsdk-android-map-display), not for planning a route (use tomtom-mapsnavsdk-android-route-planning), and not for navigating a route (use tomtom-mapsnavsdk-android-turn-by-turn-navigation).
 license: Apache-2.0
 metadata:
-  last-updated: '2026-12-04'
+  last-updated: '2026-12-23'
   sdk-version: '2.7.2'
 ---
 
