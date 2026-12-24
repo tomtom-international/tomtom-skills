@@ -4,8 +4,8 @@ description: Use when asked to upgrade, bump, or migrate the NavSDK or TomTom Ma
 allowed-tools: Read, Edit, Write, Grep, Bash, AskUserQuestion
 license: Apache-2.0
 metadata:
-  last-updated: '2026-12-04'
-  sdk-version: '2.7.2'
+  last-updated: '2026-12-24'
+  sdk-version: '2.8.2'
 ---
 
 # TomTom Maps and Navigation SDK for Android – Version Migration Skill

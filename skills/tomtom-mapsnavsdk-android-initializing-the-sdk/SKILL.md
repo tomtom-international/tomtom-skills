@@ -3,8 +3,8 @@ name: tomtom-mapsnavsdk-android-initializing-the-sdk
 description: Initializes and configures the TomTom Maps and Navigation SDK (NavSDK) at runtime in an Android app. Use when calling TomTomSdk.initialize, creating the SdkConfiguration for online or offline navigation, providing telemetry user consent, choosing where to place the initialization call (Activity, ViewModel, or dependency injection), accessing SDK components through TomTomSdk, or handling IllegalStateException and TomTomSdkFailure errors from initialization. Not for adding the TomTom Maven repository, the SDK flavor, or the API key to the Gradle build (use tomtom-mapsnavsdk-android-project-setup), not for displaying or configuring the map (use tomtom-mapsnavsdk-android-map-display), not for planning a route (use tomtom-mapsnavsdk-android-route-planning), not for navigating a route (use tomtom-mapsnavsdk-android-turn-by-turn-navigation), and not for search (use tomtom-mapsnavsdk-android-search).
 license: Apache-2.0
 metadata:
-  last-updated: '2026-12-04'
-  sdk-version: '2.7.2'
+  last-updated: '2026-12-24'
+  sdk-version: '2.8.2'
 ---
 
 # TomTom Maps and Navigation SDK for Android – SDK Initialization Skill
@@ -25,11 +25,11 @@ Before any version check or implementation step, verify that the TomTom develope
 
 ### Verify the NavSDK version
 
-This skill was published for NavSDK **2.7.2**, and the online guides it points to describe that version.
+This skill was published for NavSDK **2.8.2**, and the online guides it points to describe that version.
 
 1. Determine which NavSDK version the project uses: check the `com.tomtom.sdk` dependency versions in the Gradle version catalog (`gradle/libs.versions.toml`) or in the module build files.
-2. If the project uses a version older than 2.7.2, tell the user that the project uses an outdated NavSDK version and that guidance from the online guides may not match the project's APIs or compile against them. Recommend upgrading to 2.7.2 with the `tomtom-mapsnavsdk-android-version-migration` skill.
-3. If the project uses a version newer than 2.7.2, tell the user that the installed skills are outdated and that they should install the skills published for their NavSDK release.
+2. If the project uses a version older than 2.8.2, tell the user that the project uses an outdated NavSDK version and that guidance from the online guides may not match the project's APIs or compile against them. Recommend upgrading to 2.8.2 with the `tomtom-mapsnavsdk-android-version-migration` skill.
+3. If the project uses a version newer than 2.8.2, tell the user that the installed skills are outdated and that they should install the skills published for their NavSDK release.
 
 Do not mix guidance across versions without telling the user.
 
@@ -55,16 +55,16 @@ If the command prints nothing, the link is wrong or the file has moved. Look up 
 symbols in the API reference search index instead. Do not clone or browse the repository.
 
 If a symbol has no link and no linked file, look it up in the API reference search
-index for NavSDK 2.7.2. The `description` field is the fully qualified name,
+index for NavSDK 2.8.2. The `description` field is the fully qualified name,
 which is the import:
 
-    curl -sL https://docs.tomtom.com/files/downloads/tomtom-sdks/android/api-reference/2.7.2/scripts/pages.json | grep -oE '"description":"com\.tomtom\.sdk[^"]*\.<Symbol>"' | sort -u
+    curl -sL https://docs.tomtom.com/files/downloads/tomtom-sdks/android/api-reference/2.8.2/scripts/pages.json | grep -oE '"description":"com\.tomtom\.sdk[^"]*\.<Symbol>"' | sort -u
 
 Several results mean the name exists in more than one package. Choose the one the
 guide's context implies. Choose only GA APIs, as explained in "Use only GA APIs".
 
 The example app tracks the latest NavSDK release, which may be newer than
-2.7.2. When an import from it does not compile, use the index instead.
+2.8.2. When an import from it does not compile, use the index instead.
 Do not decompile SDK artifacts to discover imports.
 
 ### Jetpack Compose
